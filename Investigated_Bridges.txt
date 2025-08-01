@@ -1,0 +1,14 @@
+Coniston Crime Investigation
+Probable Weapon Dump Locations – Bridge Intersections
+
+This file documents two road-river intersections near shooting scenes that should be searched by the marine unit.
+
+1. Bridge near 130 Allan Street:
+   - OBJECTID: 5782
+   - FULLSTREET: Caruso Street
+   - Coordinates: ~510,983.24E, 5,148,160.56N
+
+2. Bridge near 2 East Street:
+   - OBJECTID: 3193
+   - FULLSTREET: Government Road
+   - Coordinates: ~512,200.17E, 5,148,415.17N
