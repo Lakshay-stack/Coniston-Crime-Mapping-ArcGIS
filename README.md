@@ -99,7 +99,9 @@ Coniston-Crime-Mapping-ArcGIS/
 
 **Lakshay Girdher**  
 GIS Enthusiast | ArcGIS Pro | Spatial Data Analyst  
-📍 Based in Canada | 🌐 [LinkedIn or Portfolio link]
+📍 Based in Canada | 🌐 www.linkedin.com/in/
+lakshay-girdher-a837602b7
+
 
 ---
 
